@@ -15,3 +15,5 @@ Each project lives in its own directory with its own build/run instructions and 
 | `ft_printf` | C | Variadic functions, formatting, output handling | ✅ done |
 | `get_next_line` | C | Buffered file reading, static storage, memory discipline | ✅ done |
 | `push_swap` | C | Algorithms, constraints-based sorting with stacks | ✅ done |
+| `python_module` | Python | Algorithms, Obejct-oriented Programming, 8-PEP standard | 🕐 In progress |
+
